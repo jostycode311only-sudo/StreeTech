@@ -1,0 +1,6 @@
+# Bloquear listado de directorios
+Options -Indexes
+
+# Proteger carpetas sensibles del acceso directo por navegador
+RedirectMatch 403 ^/streetech/(config|controllers|models|database)/.*$
+RedirectMatch 403 ^/streetech/(config|controllers|models|database|storage)/.*$
